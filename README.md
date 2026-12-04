@@ -62,8 +62,8 @@ Abaixo está uma captura de tela do menu e do funcionamento do sistema no termin
 
 ## 🚀 Pré-requisitos e Como Rodar
 
-Para executar o projeto na sua máquina, você vai precisar ter instalado:
-* [Python 3](https://python.org)
+Para executar o projeto na sua máquina, você vai precisar usar:
+* [compilador de PYTHON](https://www.onlinegdb.com/online_python_compiler)
 
 ### 🎲 Executando o projeto
 
