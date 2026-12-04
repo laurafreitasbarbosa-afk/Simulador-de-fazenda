@@ -1,6 +1,7 @@
 
 
-![Uploading Captura de tela 2026-12-04 154655.png…]()
+<img width="530" height="290" alt="Captura de tela 2026-12-04 154655" src="https://github.com/user-attachments/assets/11a72a6f-3c0b-45ae-8c4f-6a8b7550b2e9" />
+
 
 
 
