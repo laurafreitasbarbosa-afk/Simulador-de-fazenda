@@ -87,8 +87,8 @@ python main.py
 
 ## 🛠 Tecnologias Utilizadas
 
-* **Linguagem:** [Python](https://python.org)
-* **Banco de Dados:** [Coloque aqui o banco que vocês criaram, ex: SQLite / MySQL]
+* **Linguagem:** Python
+* **Banco de Dados:**  SQLite 
 * **Versionamento:** [Git](https://git-scm.com) e [GitHub](https://github.com)
 
 ---
@@ -97,8 +97,8 @@ python main.py
 
 Projeto desenvolvido pela equipe:
 
-* **[Laura Freitas Barbosa]** - *Desenvolvimento em Python e Banco de Dados*
-* **[Gabrielly]** - *[ajudar]*
+* **Laura Freitas Barbosa** - *Desenvolvimento em Python e Banco de Dados*
+* **Gabrielly** - *ajudar*
 
 
 ---
