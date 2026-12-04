@@ -65,24 +65,6 @@ Abaixo está uma captura de tela do menu e do funcionamento do sistema no termin
 Para executar o projeto na sua máquina, você vai precisar usar:
 * [compilador de PYTHON](https://www.onlinegdb.com/online_python_compiler)
 
-### 🎲 Executando o projeto
-
-1. Clone este repositório ou baixe os arquivos:
-```bash
-git clone https://github.com
-```
-
-2. Acesse a pasta do projeto pelo terminal:
-```bash
-cd nome-do-repositorio
-```
-
-3. Execute o arquivo principal em Python:
-```bash
-python main.py
-```
-*(Obs: caso o seu arquivo tenha outro nome, como `simulador.py`, substitua `main.py` pelo nome exato do arquivo).*
-
 ---
 
 ## 🛠 Tecnologias Utilizadas
