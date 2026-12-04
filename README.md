@@ -23,7 +23,7 @@
 
 ## Sobre o Projeto
 
-O **Simulador de Fazenda e Gestão Sustentável** é um jogo de estratégia em linha de comando (CLI) desenvolvido em **Python**. 
+O **Simulador de Fazenda e Gestão Sustentável** é um jogo de estratégia em linha de comando desenvolvido em **Python**. 
 
 No jogo, o jogador começa com um orçamento de **R$ 700,00**, **50 pontos de energia** e **10 pontos de poluição**. O objetivo é expandir sua propriedade adquirindo novas construções e equilibrando o crescimento econômico com a sustentabilidade ambiental e energética.
 
@@ -50,7 +50,7 @@ Cada imóvel adquirido altera diretamente os indicadores do jogador:
 
 ---
 
-## 📸 Demonstração da Aplicação
+##  Demonstração da Aplicação
 
 Abaixo está uma captura de tela do menu e do funcionamento do sistema no terminal:
 
@@ -74,7 +74,7 @@ Para executar o projeto na sua máquina, você vai precisar usar:
 
 ---
 
-## Equipe / Autores
+## Equipe 
 
 Projeto desenvolvido pela equipe:
 
