@@ -1,14 +1,14 @@
-# 🌾 Simulador de Fazenda e Gestão Sustentável
+#Simulador de Fazenda e Gestão Sustentável
 
 > Projeto final da disciplina de Programação em Python do curso Técnico em Desenvolvimento de Sistemas.
 
 <h4 align="center"> 
-	🚜  Status do Projeto: ✅ Concluído  🌱
+
 </h4>
 
 ---
 
-## 📋 Tabela de Conteúdos
+## Tabela de Conteúdos
 
 * [Sobre o Projeto](#-sobre-o-projeto)
 * [Mecânicas e Construções](#-mecânicas-e-construções)
@@ -21,7 +21,7 @@
 
 ---
 
-## 💻 Sobre o Projeto
+## Sobre o Projeto
 
 O **Simulador de Fazenda e Gestão Sustentável** é um jogo de estratégia em linha de comando (CLI) desenvolvido em **Python**. 
 
@@ -29,19 +29,19 @@ No jogo, o jogador começa com um orçamento de **R$ 700,00**, **50 pontos de en
 
 ---
 
-## 🏗️ Mecânicas e Construções
+## Mecânicas e Construções
 
 Cada imóvel adquirido altera diretamente os indicadores do jogador:
 
 | Construção | Custo | Impacto na Energia | Impacto na Poluição |
 | :--- | :---: | :---: | :---: |
-| **🌾 Fazenda** | R$ 200,00 | `+5` | `+10` |
-| **🌳 Parque** | R$ 150,00 | `+10` | `-30` |
-| **🏭 Fábrica** | R$ 300,00 | `-20` | `+50` |
+| ** Fazenda** | R$ 200,00 | `+5` | `+10` |
+| ** Parque** | R$ 150,00 | `+10` | `-30` |
+| ** Fábrica** | R$ 300,00 | `-20` | `+50` |
 
 ---
 
-## ⚙️ Funcionalidades (Features)
+##  Funcionalidades (Features)
 
 - [x] **Painel de Status:** Exibição em tempo real do orçamento, energia total e nível de poluição.
 - [x] **Sistema de Compras:** Aquisição de Fazendas, Parques e Fábricas com validação automática de saldo.
@@ -59,7 +59,7 @@ Abaixo está uma captura de tela do menu e do funcionamento do sistema no termin
 
 ---
 
-## 🚀 Pré-requisitos e Como Rodar
+##  Pré-requisitos e Como Rodar
 
 Para executar o projeto na sua máquina, você vai precisar usar:
 * [compilador de PYTHON](https://www.onlinegdb.com/online_python_compiler)
@@ -74,7 +74,7 @@ Para executar o projeto na sua máquina, você vai precisar usar:
 
 ---
 
-## 👥 Equipe / Autores
+## Equipe / Autores
 
 Projeto desenvolvido pela equipe:
 
@@ -84,6 +84,6 @@ Projeto desenvolvido pela equipe:
 
 ---
 
-## 📝 Licença
+##  Licença
 
 Este projeto foi desenvolvido para fins educacionais no curso Técnico em Desenvolvimento de Sistemas.
