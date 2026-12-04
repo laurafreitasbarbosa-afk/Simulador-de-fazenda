@@ -54,9 +54,8 @@ Cada imóvel adquirido altera diretamente os indicadores do jogador:
 
 Abaixo está uma captura de tela do menu e do funcionamento do sistema no terminal:
 
-![Print do código e execução do projeto](imagem1.png)
+<img width="737" height="287" alt="imagem 1" src="https://github.com/user-attachments/assets/cfbc1290-d419-49c4-b551-d5dae7095394" />
 
-*(Dica: Tire um print do seu terminal rodando o jogo, salve como `imagem1.png` e suba no repositório junto com os outros arquivos!)*
 
 ---
 
