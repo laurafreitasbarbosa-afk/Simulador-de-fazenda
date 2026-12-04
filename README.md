@@ -1,3 +1,9 @@
+
+
+![Uploading Captura de tela 2026-12-04 154655.png…]()
+
+
+
 #Simulador de Fazenda e Gestão Sustentável
 
 > Projeto final da disciplina de Programação em Python do curso Técnico em Desenvolvimento de Sistemas.
