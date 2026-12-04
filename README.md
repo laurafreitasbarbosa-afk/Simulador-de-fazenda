@@ -97,9 +97,9 @@ python main.py
 
 Projeto desenvolvido pela equipe:
 
-* **[Seu Nome Completo]** - *Desenvolvimento em Python e Banco de Dados*
-* **[Nome do Colega 2]** - *[Função do colega]*
-* **[Nome do Colega 3]** - *[Função do colega]*
+* **[Laura Freitas Barbosa]** - *Desenvolvimento em Python e Banco de Dados*
+* **[Gabrielly]** - *[ajudar]*
+
 
 ---
 
